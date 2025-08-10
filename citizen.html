@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Citizen Dashboard - GramVikas</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Header -->
+  <section id="header">
+    <header class="p-3 custom-burgundy">
+      <div class="container">
+        <div class="d-flex flex-wrap align-items-center justify-content-between">
+          <img src="Resources/Images/logo.png" height="50" width="100" alt="GramVikas Logo">
+
+          <ul class="nav mb-2 justify-content-center mb-md-0">
+            <li><a href="index.html" class="nav-link px-2 text-white">Home</a></li>
+            <li><a href="#" class="nav-link px-2 text-secondary">Dashboard</a></li>
+            <li><a href="#" class="nav-link px-2 text-white">Profile</a></li>
+            <li><a href="#" class="nav-link px-2 text-white">Logout</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+  </section>
+
+  <!-- Dashboard Content -->
+  <section class="container my-5">
+    <h1 class="mb-4 fw-bold text-primary">Welcome, Citizen!</h1>
+
+    <!-- Quick Action Cards -->
+    <div class="row g-4 mb-5">
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Submit Complaint</h5>
+            <p class="card-text">Report electricity, water, road, or other issues.</p>
+            <a href="ComplaintForm.html" class="btn btn-primary">Report Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Track Projects</h5>
+            <p class="card-text">Follow local development projects in real-time.</p>
+            <a href="projectprogress.html" class="btn btn-success">Track</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Scheme Finder</h5>
+            <p class="card-text">Find welfare schemes you qualify for.</p>
+            <a href="eligibilitylast.html" class="btn btn-warning">Find Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="card text-center shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title">Electricity Reporting</h5>
+            <p class="card-text">Update electricity status in your area.</p>
+            <a href="#" class="btn btn-danger">Update</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Recent Complaints Table -->
+    <div class="card shadow-sm mb-5">
+      <div class="card-header bg-primary text-white">
+        Recent Complaints
+      </div>
+      <div class="card-body">
+        <table class="table table-hover">
+          <thead>
+            <tr>
+              <th scope="col">Complaint ID</th>
+              <th scope="col">Category</th>
+              <th scope="col">Date</th>
+              <th scope="col">Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#101</td>
+              <td>Water Supply</td>
+              <td>2025-08-05</td>
+              <td><span class="badge bg-warning">In Progress</span></td>
+            </tr>
+            <tr>
+              <td>#102</td>
+              <td>Road Repair</td>
+              <td>2025-08-04</td>
+              <td><span class="badge bg-success">Resolved</span></td>
+            </tr>
+            <tr>
+              <td>#103</td>
+              <td>Electricity</td>
+              <td>2025-08-03</td>
+              <td><span class="badge bg-danger">Pending</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Announcements -->
+    <div class="card shadow-sm">
+      <div class="card-header bg-success text-white">
+        Announcements
+      </div>
+      <div class="card-body">
+        <ul>
+          <li>Village meeting scheduled for 10th August at Panchayat Hall.</li>
+          <li>New health camp to be organized on 15th August.</li>
+          <li>Electricity maintenance work planned on 12th August.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-light text-center py-3 mt-5">
+    <p>© 2025 GramVikas. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
